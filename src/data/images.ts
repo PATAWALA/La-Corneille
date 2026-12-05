@@ -14,6 +14,7 @@ export const images = {
     810,
     "Des bénévoles travaillent la terre devant les tunnels de culture de La Corneille, par grand beau temps",
   ),
+  heroSide: p("34", 1278, 1704, "Un membre de La Corneille présente des poireaux fraîchement récoltés"),
   project: p(
     "14",
     1800,

@@ -28,7 +28,10 @@ export function Hero() {
           <p className="max-w-xs text-sm leading-relaxed text-muted sm:text-base">{site.tagline}</p>
         </Reveal>
 
-        <Reveal delay={0.08} className="flex flex-col items-start gap-6 lg:col-span-7 lg:col-start-6">
+        <Reveal
+          delay={0.08}
+          className="flex flex-col items-start gap-6 lg:col-span-7 lg:col-start-6 lg:row-span-2 lg:row-start-1"
+        >
           <h1 className="font-serif text-3xl leading-[1.1] tracking-tight text-balance sm:text-4xl lg:text-5xl">
             {home.title}
           </h1>
@@ -53,6 +56,18 @@ export function Hero() {
             >
               Formations et Teambuildings
             </a>
+          </div>
+        </Reveal>
+
+        <Reveal delay={0.15} className="lg:col-span-4 lg:row-start-2">
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-2xl lg:max-w-none">
+            <Image
+              src={images.heroSide.src}
+              alt={images.heroSide.alt}
+              fill
+              sizes="(min-width: 1024px) 320px, (min-width: 640px) 384px, 100vw"
+              className="object-cover object-top"
+            />
           </div>
         </Reveal>
       </div>

@@ -75,7 +75,7 @@ export function Header() {
         <nav
           id="menu-mobile"
           aria-label="Navigation mobile"
-          className="fixed inset-x-0 top-16 bottom-0 overflow-y-auto bg-background px-5 pb-10 pt-4 lg:hidden"
+          className="fixed inset-x-0 top-16 h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain bg-background px-5 pb-10 pt-4 lg:hidden"
         >
           <ul className="flex flex-col">
             {nav.map((item) => (
